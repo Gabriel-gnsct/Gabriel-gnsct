@@ -1,16 +1,18 @@
-## Hi there 👋
+# Olá, eu sou Gabriel!
+Tecnólogo em Radiologia de formação (2017 - 2019); <br>
+Mestre em Tecnologia Nuclear pela Universidade de São Paulo (2020 - 2022); <br>
+Doutorado em Tecnologia Nuclear pela Universidade de São Paulo (2023 - andamento); e <br>
+MBA em Data Science and Analytics pela USP/Esalq (2025 - andamento).
 
-<!--
-**Gabriel-gnsct/Gabriel-gnsct** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+## Projetos de Análise de Dados
+### [Análise de Startups Unicórnios no Período de 2012 a 2022] (link)
+#### Feramentas Utilizadas:
+ * **Linguagem:** Python
+ * **Manipulação de Dados:** Pandas, Numpy
+ * **Visualização:** Matplotlib, Seaborn
+ * **Ambiente:** Google Colab
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Fraude em Cartão de Crédito
+
+## Certificações
