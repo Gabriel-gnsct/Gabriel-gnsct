@@ -1,4 +1,4 @@
-# Olá, eu sou Gabriel!
+# Oi, eu sou Gabriel!
 Tecnólogo em Radiologia de formação (2017 - 2019); <br>
 Mestre em Tecnologia Nuclear pela Universidade de São Paulo (2020 - 2022); <br>
 Doutorado em Tecnologia Nuclear pela Universidade de São Paulo (2023 - andamento); e <br>
