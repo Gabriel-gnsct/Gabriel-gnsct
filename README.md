@@ -13,6 +13,7 @@ MBA em Data Science and Analytics pela USP/Esalq (2025 - andamento).
  * **Visualização:** Matplotlib, Seaborn
  * **Ambiente:** Google Colab
 
-### Fraude em Cartão de Crédito
+
 
 ## Certificações
+### Google Data Analytics (2026 - andamento)
