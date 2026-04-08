@@ -6,7 +6,7 @@ MBA em Data Science and Analytics pela USP/Esalq (2025 - andamento).
 
 
 ## Projetos de Análise de Dados
-### [Análise de Startups Unicórnios no Período de 2012 a 2022] (link)
+### [Análise de Startups Unicórnios no Período de 2012 a 2022](https://github.com/Gabriel-gnsct/Projeto-Unic-rnios)
 #### Feramentas Utilizadas:
  * **Linguagem:** Python
  * **Manipulação de Dados:** Pandas, Numpy
